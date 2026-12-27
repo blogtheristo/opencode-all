@@ -1,13 +1,16 @@
 # Admin Manual — opencode-all (Living Engine)
 
+> **Retired design (27.12.2026).** This manual describes the batch worker that resumed halted sessions. It is kept as a record. The tool named `opencode-all` now works differently, and its manual is in our product repository. See the note at the top of `README.md`.
+
 ***
 
 # VERSION AND AGENT HISTORY
 
-Version: 1.0
+Version: 1.0.1
 
 Sessions & Modifications:
 
+- Version: 1.0.1 | Tool: Claude Code (web) | Date: 27.12.2026 | Changes: Note that this manual describes the retired batch worker
 - Version: 1.0 | Tool: OpenCode (Investor Deck V6 session) | Session: opencode-all-admin-manual | Date: 05.09.2026 | Changes: Initial creation. Documents the opencode-all batch processing system: architecture, queue lifecycle, batch worker operations, tmux launcher, evidence tooling, DGX Spark deployment, troubleshooting, and the DWS Engineering Standard (DDM-v1) policy layer.
 
 Session Links & References:
