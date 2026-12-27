@@ -1,5 +1,15 @@
 > **Note:** This repository (`blogtheristo/opencode-all`) is a fork of [anomalyco/opencode](https://github.com/anomalyco/opencode), maintained by [Lifetime Oy](https://lifetime.fi) for DWS IQ 6 development. It is **not** affiliated with [opencode.ai](https://opencode.ai) or the original OpenCode team.
 
+> **What this repository is, and what it is not (27.12.2026)**
+>
+> | | Where | What it is |
+> | --- | --- | --- |
+> | This repository | `blogtheristo/opencode-all` | The OpenCode source with our changes. It is kept for reading and for proposing fixes. We do not build or run it in production. |
+> | OpenCode as we run it | npm, `@opencode/cli`, at one pinned version | The official release. |
+> | The `opencode-all` tool | Our product repository (private) | A small helper that takes one named task at a time: a merge conflict that our unattended loop could not solve, or a quick fix in named files. A person reviews and merges the result. It has its own version number and changelog there. |
+>
+> The two share a name, not code. Issues with OpenCode itself belong [upstream](https://github.com/anomalyco/opencode/issues).
+
 <p align="center">
   <a href="https://opencode.ai">
     <picture>
